@@ -1,0 +1,14 @@
+{
+  "textbook_pages": 92,
+  "textbook_chunks": 129,
+  "exam_years": [
+    "2021-2022",
+    "2022-2023",
+    "2023-2024",
+    "2024-2025",
+    "2025-2026"
+  ],
+  "exam_count": 5,
+  "ocr_manual_review_required": true,
+  "total_chunks": 134
+}
